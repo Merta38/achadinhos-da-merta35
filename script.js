@@ -17,7 +17,7 @@ function produtoEstaCadastrado(p){
 
 // Categorias agrupadas: um botão pode mostrar produtos de mais de uma categoria.
 const gruposDeCategorias = {
-  "Beleza & Cuidados Pessoais":["Beleza", "Cuidados Pessoais"], "Casa & Utilidades": ["Casa", "Utilidades"]
+  "Beleza & Cuidados Pessoais":["Beleza", "Cuidados Pessoais"], "Casa & Utilidades": ["Casa", "Utilidades"], "Moda & Acessórios": ["Moda", "Acessórios"]
   };
 
 function produtoPertenceCategoria(p, categoriaSelecionada){
